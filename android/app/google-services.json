@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "447118241374",
+    "project_id": "pruebaflutter-71c34",
+    "storage_bucket": "pruebaflutter-71c34.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:447118241374:android:921358b644542c0ba9cecf",
+        "android_client_info": {
+          "package_name": "com.localhost.prueba_tecnica_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC0L-hE2Zz-BPzuCvJoKcmdru815b-JFnI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
